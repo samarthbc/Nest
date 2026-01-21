@@ -19,19 +19,27 @@
 
 We encourage behaviors that contribute to a positive environment:
 
--  Demonstrating empathy and kindness toward other people
--  Being respectful of differing opinions, viewpoints, and experiences
--  Giving and gracefully accepting constructive feedback
--  Accepting responsibility and apologizing for mistakes
--  Focusing on what is best for the overall community
+- Demonstrating empathy and kindness toward other people
+
+- Being respectful of differing opinions, viewpoints, and experiences
+
+- Giving and gracefully accepting constructive feedback
+
+- Accepting responsibility and apologizing for mistakes
+
+- Focusing on what is best for the overall community
 
 ### Unacceptable Behaviors
 
 !!! warning "The following behaviors are considered unacceptable"
     - Use of sexualized language or imagery
+
     - Trolling, insulting comments, and personal attacks
+
     - Public or private harassment
+
     - Publishing others' private information without permission
+
     - Other inappropriate conduct in a professional setting
 
 ## Enforcement
@@ -42,8 +50,11 @@ We encourage behaviors that contribute to a positive environment:
     Community leaders are responsible for:
 
     - Clarifying and enforcing standards of acceptable behavior
+
     - Taking appropriate and fair corrective action
+
     - Removing, editing, or rejecting contributions not aligned with this Code
+
     - Communicating moderation decisions when appropriate
 
 ### Reporting Process
@@ -82,10 +93,9 @@ Community leaders follow these impact guidelines when determining consequences:
 
 This Code of Conduct is adapted from the [Contributor Covenant](https://www.contributor-covenant.org/version/2/0/code_of_conduct.html), version 2.0, available at [contributor-covenant.org](https://www.contributor-covenant.org/version/2/0/code_of_conduct.html).
 
-
-
 Community Impact Guidelines were inspired by [Mozilla's code of conduct enforcement ladder](https://github.com/mozilla/diversity).
 
 !!! note "Additional Resources"
     - [Contributor Covenant FAQ](https://www.contributor-covenant.org/faq)
+
     - [Available Translations](https://www.contributor-covenant.org/translations)

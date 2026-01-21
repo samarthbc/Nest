@@ -129,9 +129,9 @@ Before contributing, ensure you have the following installed:
     ```
 
     !!! note
-        *Run this from the project root directory
+        * Run this from the project root directory
         * Keep this terminal session running
-        *Wait for [Nest local](http://localhost:8000/api/v0) to respond
+        * Wait for [Nest local](http://localhost:8000/api/v0) to respond
         * Use separate terminal sessions for other commands
 
 6. **Initialize Data**
@@ -144,10 +144,9 @@ Before contributing, ensure you have the following installed:
 7. **Verify Setup**
 
     Check these endpoints:
-    <br>
-    > [Projects Endpoint](http://localhost:8000/api/v0/projects/)
-    <br>
-    > [Issues Endpoint](http://localhost:8000/api/v0/issues/)
+
+    * [Projects Endpoint](http://localhost:8000/api/v0/projects/)
+    * [Issues Endpoint](http://localhost:8000/api/v0/issues/)
 
 ## Optional Setup
 
@@ -218,6 +217,7 @@ To fetch GitHub OWASP data locally:
     ```
 
 3. **Configure Slack App**
+
     * Use [NestBot manifest file](https://github.com/OWASP/Nest/blob/main/backend/apps/slack/MANIFEST.yaml) (copy its contents and save it into `Features -- App Manifest`).
     * Replace slash commands endpoint with your ngrok domain
     * Reinstall your Slack application after making the changes using `Settings -- Install App` section
@@ -228,8 +228,9 @@ To fetch GitHub OWASP data locally:
 
 ```bash
 make check
-#This command runs linters and other static analysis tools for both the frontend and backend.
 ```
+
+This command runs linters and other static analysis tools for both the frontend and backend.
 
 !!! warning
     PRs failing code quality checks will not be reviewed.
@@ -238,9 +239,9 @@ make check
 
 ```bash
 make test
-#Our CI/CD pipelines automatically run tests against every Pull Request,
-#You can run tests locally before submitting a PR.
 ```
+
+Our CI/CD pipelines automatically run tests against every Pull Request. You can run tests locally before submitting a PR.
 
 !!! warning
     PRs failing tests will not be merged.
@@ -248,6 +249,7 @@ make test
 #### Test Coverage
 
 * Minimum test coverage requirement for the Backend: [pyproject.toml](https://github.com/OWASP/Nest/blob/main/backend/pyproject.toml)
+
 * Minimum test coverage requirement for the Frontend: [jest.config.ts](https://github.com/OWASP/Nest/blob/main/frontend/jest.config.ts)
 
 !!! danger "Important Notice"
@@ -259,55 +261,61 @@ make test
 ### 1. Find an Issue
 
 * Browse [issues](https://github.com/owasp/nest/issues)
+
 * If you want to work on something specific, create a new issue or comment on an existing one to let others know
 
 ### 2. Branch Creation
 
 ```bash
 git checkout -b feature/my-feature-name
-#Always create a feature branch for your work
 ```
+
+Always create a feature branch for your work.
 
 ### 3. Make Changes and Commit
 
 * Check that your commits include only related and intended changes. Do not include unrelated files.
+
 * Follow best practices for code style and testing.
 
-- **Add tests** for any new functionality or changes to ensure proper coverage.
-  * **Run the code quality checks**:
+* **Add tests** for any new functionality or changes to ensure proper coverage.
 
-      ```bash
-      make check
-      ```
+* **Run the code quality checks**:
 
-  * **Run tests to ensure everything works correctly**:
+    ```bash
+    make check
+    ```
 
-      ```bash
-      make test
-      ```
+* **Run tests to ensure everything works correctly**:
 
-  * **Write meaningful commit messages**:
+    ```bash
+    make test
+    ```
 
-      ```bash
-      git commit -m "Add feature: short description"
-      ```
+* **Write meaningful commit messages**:
+
+    ```bash
+    git commit -m "Add feature: short description"
+    ```
 
 ### 4. Push Changes
 
-- **Push your branch to the repository**:
+Push your branch to the repository:
 
-    ```bash
-    git push origin feature/my-feature-name
-    ```
+```bash
+git push origin feature/my-feature-name
+```
 
 ### 5. Pull Request
 
 * Submit a **Pull Request** (PR) to the `main` branch
+
 * Your PR will trigger CI/CD pipelines that run automated checks and tests
 
 ### 6. Review Process
 
 * Address feedback from maintainers during code review.
+
 * Once approved, your PR will be merged into the main branch.
 
 ## Troubleshooting
@@ -316,19 +324,22 @@ git checkout -b feature/my-feature-name
 
 This error is usually caused by incorrect encoding of `.env` files. To resolve the issue, follow these steps:
 
-## Steps to Fix the Encoding Issue
+### Steps to Fix the Encoding Issue
 
 1. **Open the `.env` file in a text editor** (e.g., Visual Studio Code).
+
 2. **Check and change the encoding**:
-   * Click on the encoding information in the bottom-right corner of the VS Code window.
-   * Select **"Save with Encoding"**.
-   * Choose **"UTF-8"** from the list (ensure it's not "UTF-8 with BOM").
+    * Click on the encoding information in the bottom-right corner of the VS Code window.
+    * Select **"Save with Encoding"**.
+    * Choose **"UTF-8"** from the list (ensure it's not "UTF-8 with BOM").
+
 3. **Save the file** with the correct encoding.
-4. **Restart the application** using the command
-   **`make run`**.
+
+4. **Restart the application** using the command `make run`.
 
 ## Code of Conduct
 
 Please follow our [Code of Conduct](code-of-conduct.md) when interacting with other contributors.
+
 !!! success "Thank You"
     Thank you for contributing to Nest! Your contributions help make this project better for everyone.
